@@ -1,7 +1,7 @@
 url: https://api.inuappcenter.kr
-status: down
+status: degraded
 code: 502
-responseTime: 617
-lastUpdated: 2026-12-27T02:22:03.069Z
+responseTime: 38405
+lastUpdated: 2026-12-27T05:04:18.730Z
 startTime: 2022-02-21T16:44:41.000Z
 generator: Upptime <https://github.com/upptime/upptime>
